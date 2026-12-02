@@ -116,4 +116,8 @@ Do not post personal data or tokens in Issues.
 
 ---
 
+## Third-Party Plugins
+
+The launcher allows installing and running third-party plugins (JavaScript scripts). The developers of Klone Launcher are **not responsible** for any third-party plugins downloaded or installed by the user, nor for any damage, data loss, or malfunctions caused by their use. Users install and run plugins at their own risk.
+
 *This document is provided for informational purposes and does not constitute legal advice.*
